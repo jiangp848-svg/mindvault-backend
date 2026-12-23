@@ -1,3 +1,8 @@
 spring:
   application:
     name: mindvault-backend
+  datasource:
+    url: jdbc:mysql://localhost:3306/mindvault?useSSL=false&serverTimezone=Asia/Shanghai&characterEncoding=utf8&allowPublicKeyRetrieval=true
+    username: root
+    password: ${DB_PASSWORD}
+    driver-class-name : com.mysql.cj.jdbc.Driver
